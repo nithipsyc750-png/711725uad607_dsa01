@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T10:17:20Z",
+  "generated_at": "2026-12-16T10:43:07Z",
   "installation_id": "038a6bba-0f8d-44bc-b68f-9f555e580a28",
   "integrity_flags": [],
-  "log_head_hash": "67c2d6162da05e21f320e335ddb4cb6337e8b3b57b44ffe19479d0955713abd8",
-  "log_head_seq": 103,
-  "previous_commit": "4f279bddd6a20969c3d8a4e6c2221a1d8b6d725f",
-  "previous_snapshot_hash": "6dbd6bcbec9a6236a864166920b8ae3290043c162ae8cce2e0eed2d1e035b97b",
+  "log_head_hash": "b8009210df60c46b287aac02466f0c69fcb2a0695e8e673d99cd7a57788eaf4c",
+  "log_head_seq": 106,
+  "previous_commit": "ba581ea86a3897fdfb2923dfe582896b01d4bde7",
+  "previous_snapshot_hash": "4d879100716c552cb1b59e3aea40529e6047e2437c4a3dfa94be49ab00e06e7b",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "7954c8a9-1959-42da-af37-5cd056baef2a",
+  "snapshot_id": "99ee7543-1101-421a-a39a-f086f2fee221",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -599,7 +599,7 @@
           },
           {
             "activity_id": "m5-tree-depth",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -625,9 +625,12 @@
           },
           {
             "activity_id": "m6-match-clues",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 6,
+              "score": 6
+            },
+            "passed": true
           },
           {
             "activity_id": "m6-order-method",
@@ -720,13 +723,13 @@
             "passed": false
           }
         ],
-        "activities_passed": 0,
+        "activities_passed": 1,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 383
+    "xp_total": 388
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
